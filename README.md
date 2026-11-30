@@ -3,7 +3,8 @@
 **Live walking navigation, search and offline maps for Zhengzhou University (郑州大学).**
 An installable, bilingual (English / 中文) Progressive Web App that runs entirely in the browser.
 
-> Unofficial student project. Not affiliated with Zhengzhou University.
+> **Software Project Management course project** at Zhengzhou University (郑州大学).
+> This is an unofficial student project and is not affiliated with or endorsed by the university.
 
 **Live demo:** https://mwmrealm.github.io/mapminds/
 
