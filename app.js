@@ -585,7 +585,7 @@ function placeUserMarker() {
   if (!map || !USER) return;
   const ll = [USER.lat, USER.lon];
   if (!userMarker) {
-    userMarker = L.marker(ll, { icon: L.divIcon({ className: '', iconSize: [42, 42], iconAnchor: [21, 21], html: '<div class="me-wrap"><b class="me-n">N</b><b class="me-e">E</b><b class="me-s">S</b><b class="me-w">W</b><div class="me-dot"></div></div>' }), zIndexOffset: 1000, interactive: false }).addTo(map);
+    userMarker = L.marker(ll, { icon: L.divIcon({ className: 'mobile-user-marker', iconSize: [64, 64], iconAnchor: [32, 32], html: '<div class="me-wrap" aria-label="Your position with north, east, south and west compass labels"><span class="me-n">N</span><span class="me-e">E</span><span class="me-s">S</span><span class="me-w">W</span><div class="me-dot"></div></div>' }), zIndexOffset: 1000, interactive: false }).addTo(map);
     userCircle = L.circle(ll, { radius: USER.acc, color: '#2F80ED', weight: 1, fillOpacity: .08, interactive: false }).addTo(map);
   } else { userMarker.setLatLng(ll); userCircle.setLatLng(ll).setRadius(USER.acc); }
 }

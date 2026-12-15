@@ -1,7 +1,7 @@
 /* MapMinds service worker — app shell precache + offline tiles */
 'use strict';
 
-const VERSION = 'v4.7';
+const VERSION = 'v4.8';
 const SHELL = [
   './',
   'index.html',
