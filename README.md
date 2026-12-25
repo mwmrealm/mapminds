@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" width="150" alt="MapMinds compass logo">
+</p>
+
 # MapMinds – ZZU Campus Navigator
 
 **Live walking navigation, search and offline maps for Zhengzhou University (郑州大学).**
@@ -17,6 +21,7 @@ An installable, bilingual (English / 中文) Progressive Web App that runs entir
 - **Live map** of the campus with categories: gates, library, food, parking, bus stops, sports, photo spots, medical and buildings
 - **Turn-by-turn walking navigation** with GPS tracking, compass heading, automatic re-routing when you leave the route, and optional voice guidance
 - **Walking and cycling routes**, with up to three route options
+- **Interactive 3D campus model** with place pins, route overlays and a GPS-following view that switches on when you enter campus
 - **Smart search** that understands English, Chinese characters and pinyin, plus alternative names (for example "Main Gate" finds the South Gate)
 - **QR codes**: scan a code to jump to a place, and generate QR codes for any place
 - **Offline use**: save the map once while online, then use it without internet
@@ -41,6 +46,7 @@ An installable, bilingual (English / 中文) Progressive Web App that runs entir
 | Frontend | HTML, CSS (Tailwind build), vanilla JavaScript |
 | Map | [Leaflet](https://leafletjs.com/) with OpenStreetMap tiles |
 | Routing | OSRM and Valhalla (OpenStreetMap community servers) |
+| 3D campus | [Three.js](https://threejs.org/) and GLTFLoader, rendering the bundled `campus.glb` model |
 | Offline | Service worker (app shell precache, tile cache) |
 | Search | pinyin-pro |
 | QR | jsQR (scan) and qrcode.js (generate) |
@@ -58,8 +64,11 @@ All libraries are bundled in `vendor/`, so the app has no build step and works o
 | Path | Description |
 |---|---|
 | `index.html` | Main app (splash, home, map, offline, steps, settings) |
+| `logo.png` | MapMinds compass logo used in the app and this README |
 | `app.js` | Map, search, place data loading, QR, settings |
 | `nav.js` | GPS, routing and live turn-by-turn navigation |
+| `campus3d.js` | Interactive 3D campus view, place pins and route visualization |
+| `campus.glb` | 3D campus model loaded by the 3D view |
 | `qr.js` | QR code scanning and generation |
 | `editor.js` | In-app place editor |
 | `i18n.js`, `i18n-extra.js` | English and Chinese text |
@@ -71,6 +80,7 @@ All libraries are bundled in `vendor/`, so the app has no build step and works o
 | `campus-places.csv` | The same places as a spreadsheet-friendly file |
 | `campus-graph.json` | Campus path graph (nodes and edges) |
 | `map-en.jpg`, `map-zh.jpg` | Illustrated overview maps (unofficial, not to scale) |
+| `vendor/three/` | Bundled Three.js runtime and GLTFLoader for the 3D model |
 | `vendor/` | Bundled third-party libraries |
 | `.github/` | Data validation script and CI workflow |
 
